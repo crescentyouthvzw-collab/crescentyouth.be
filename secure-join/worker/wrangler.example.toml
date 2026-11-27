@@ -1,0 +1,24 @@
+name = "crescent-join-staging"
+main = "worker.mjs"
+compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
+[vars]
+JOIN_ENABLED = "false"
+ALLOWED_ORIGIN = "https://staging.example.invalid"
+TURNSTILE_SITE_KEY = ""
+[[d1_databases]]
+binding = "DB"
+database_name = "crescent-join-staging"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+[[ratelimits]]
+name = "IP_LIMIT"
+namespace_id = "61001"
+simple = { limit = 12, period = 60 }
+[[ratelimits]]
+name = "PHONE_LIMIT"
+namespace_id = "61002"
+simple = { limit = 3, period = 60 }
+[triggers]
+crons = ["17 3 * * *"]
