@@ -1,0 +1,3 @@
+CREATE TABLE applications (reference TEXT PRIMARY KEY NOT NULL,name TEXT NOT NULL,phone TEXT NOT NULL,city TEXT NOT NULL,group_name TEXT NOT NULL CHECK(group_name IN ('brothers','sisters')),ip_country TEXT NOT NULL,review_lane TEXT NOT NULL CHECK(review_lane IN ('standard','manual')),created_at INTEGER NOT NULL,status TEXT NOT NULL CHECK(status IN ('pending','approved','rejected')));
+CREATE UNIQUE INDEX one_pending ON applications(phone,group_name) WHERE status='pending';
+CREATE INDEX expiry ON applications(created_at);
