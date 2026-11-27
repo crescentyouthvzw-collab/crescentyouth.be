@@ -284,9 +284,9 @@ const translations = {
     contact_email_hint: 'We proberen binnen 24–48 uur te reageren.',
 
     contact_whatsapp_title: 'WhatsApp groepen',
-    contact_whatsapp_text: 'Sluit je aan bij onze communitygroepen via WhatsApp:',
-    contact_whatsapp_brothers: 'Broeders – WhatsApp groep',
-    contact_whatsapp_sisters: 'Zusters – WhatsApp groep',
+    contact_whatsapp_text: 'Vraag veilig toegang aan tot onze WhatsApp-groepen:',
+    contact_whatsapp_brothers: 'Broeders – toegang aanvragen',
+    contact_whatsapp_sisters: 'Zusters – toegang aanvragen',
 
     contact_social_title: 'Sociale media',
     contact_social_text: 'Volg ons voor activiteiten, updates en communitynieuws:',
@@ -516,9 +516,9 @@ const translations = {
     contact_email_hint: 'We try to respond within 24–48 hours.',
 
     contact_whatsapp_title: 'WhatsApp groups',
-    contact_whatsapp_text: 'Join our community groups via WhatsApp:',
-    contact_whatsapp_brothers: 'Brothers – WhatsApp group',
-    contact_whatsapp_sisters: 'Sisters – WhatsApp group',
+    contact_whatsapp_text: 'Request secure access to our WhatsApp groups:',
+    contact_whatsapp_brothers: 'Brothers – request access',
+    contact_whatsapp_sisters: 'Sisters – request access',
 
     contact_social_title: 'Social media',
     contact_social_text: 'Follow us for activities, updates and community news:',
@@ -749,9 +749,9 @@ const translations = {
     contact_email_hint: 'Nous essayons de répondre dans les 24–48 heures.',
 
     contact_whatsapp_title: 'Groupes WhatsApp',
-    contact_whatsapp_text: 'Rejoins nos groupes communautaires sur WhatsApp :',
-    contact_whatsapp_brothers: 'Frères – Groupe WhatsApp',
-    contact_whatsapp_sisters: 'Sœurs – Groupe WhatsApp',
+    contact_whatsapp_text: 'Demande un accès sécurisé à nos groupes WhatsApp :',
+    contact_whatsapp_brothers: 'Frères – demander un accès',
+    contact_whatsapp_sisters: 'Sœurs – demander un accès',
 
     contact_social_title: 'Réseaux sociaux',
     contact_social_text: 'Suis-nous pour des activités, mises à jour et actualités:',
@@ -1023,10 +1023,10 @@ const translations = {
 
     contact_whatsapp_title: 'مجموعات واتساب',
 
-    contact_whatsapp_text: 'انضم إلى مجموعات مجتمعنا عبر واتساب:',
+    contact_whatsapp_text: 'اطلب الانضمام الآمن إلى مجموعات واتساب:',
 
-    contact_whatsapp_brothers: 'مجموعة الإخوة',
-    contact_whatsapp_sisters: 'مجموعة الأخوات',
+    contact_whatsapp_brothers: 'الإخوة – طلب الانضمام',
+    contact_whatsapp_sisters: 'الأخوات – طلب الانضمام',
 
     contact_social_title: 'وسائل التواصل الاجتماعي',
 
