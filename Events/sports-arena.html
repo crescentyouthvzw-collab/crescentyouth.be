@@ -4,20 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#1e3d2f">
-    <meta name="description" content="The Social Arena van Crescent Youth vzw: sociale spellen en sport op zondag 29 november 2026, 12:30–16:30, in Buurtcentrum Xaverianen, Sint-Michiels, Brugge.">
+    <meta name="description" content="Op 29 november 2026 kwamen jongeren samen in Buurtcentrum Xaverianen in Brugge voor groepsspellen, teamuitdagingen en sport.">
     <title>The Social Arena | Crescent Youth</title>
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
     <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="/Events/sports-arena.css?v=20261110-capacity">
-    <link rel="stylesheet" href="/Events/event-registration.css?v=20261111-qa">
-    <script defer src="/Events/sports-arena-config.js?v=20261109-4"></script>
-    <script defer src="/Events/sports-arena.js?v=20261111-qa"></script>
+    <script defer src="/Events/sports-arena.js?v=20261129-recap"></script>
     <link rel="canonical" href="https://crescentyouth.be/Events/sports-arena.html">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://crescentyouth.be/Events/sports-arena.html">
     <meta property="og:title" content="The Social Arena | Crescent Youth">
-    <meta property="og:description" content="The Social Arena van Crescent Youth vzw: sociale spellen en sport op zondag 29 november 2026, 12:30–16:30, in Buurtcentrum Xaverianen, Sint-Michiels, Brugge.">
+    <meta property="og:description" content="Op 29 november 2026 kwamen jongeren samen in Buurtcentrum Xaverianen in Brugge voor groepsspellen, teamuitdagingen en sport.">
     <link rel="stylesheet" href="/site-audit.css?v=20261109-footer">
     <script defer src="/site-audit.js?v=20261109-footer"></script>
     <meta property="og:image" content="https://crescentyouth.be/images/The%20sports%20arena/Emerald%20Bruges%20Sports%20Panorama.webp">
@@ -55,7 +53,7 @@
     <section class="arena-hero" id="top">
         <div class="arena-hero-decoration" aria-hidden="true"><span></span><span></span><span></span></div>
         <div class="arena-hero-content">
-            <div class="arena-eyebrow" data-i18n="hero_kicker">CRESCENT YOUTH PRESENTEERT</div>
+            <div class="arena-eyebrow" data-i18n="hero_kicker">Afgelopen sport- en sociaal event</div>
             <h1>The Social Arena</h1>
             <p class="arena-categories" data-i18n="hero_categories">SPORT • SPEL • VERBINDING</p>
             <p class="arena-tagline">More Than Sports. A Place to Connect.</p>
@@ -65,8 +63,8 @@
                 <span><i class="fas fa-location-dot" aria-hidden="true"></i><span dir="ltr">Xaverianen · Xaverianenstraat 13/3, 8200 Sint-Michiels, Brugge</span></span>
             </div>
             <div class="arena-hero-actions">
-                <a href="#details" class="btn btn-primary" data-i18n="view_details">Bekijk eventdetails</a>
-                <a href="#registration" class="btn btn-outline" data-i18n="registration_info">Registratie-info</a>
+                <a href="#details" class="btn btn-primary" data-i18n="view_details">Bekijk de terugblik</a>
+                <a href="/Events/calendar.html#calendar-past-events" class="btn btn-outline" data-i18n="all_past">Alle afgelopen events</a>
             </div>
         </div>
     </section>
@@ -74,73 +72,27 @@
     <section class="section arena-intro" id="details">
         <span class="section-kicker" data-i18n="about_kicker">Crescent Youth vzw</span>
         <h2 data-i18n="about_title">Meer dan sport. Samen verbinden.</h2>
-        <p class="section-intro" data-i18n="about_text">The Social Arena brengt jongeren samen voor sport, interactieve spellen en echte ontmoetingen. Maak nieuwe vrienden, doe mee aan leuke uitdagingen en geniet van een respectvolle en ontspannen sfeer.</p>
+        <p class="section-intro" data-i18n="about_text">Op 29 november 2026 kwamen jongeren samen in Buurtcentrum Xaverianen in Brugge voor groepsspellen, teamuitdagingen en sport.</p>
         <div class="event-detail-grid">
             <div class="detail-card"><i class="far fa-calendar-check" aria-hidden="true"></i><small data-i18n="label_date">Datum</small><strong data-i18n="event_date">Zondag 29 november 2026</strong></div>
             <div class="detail-card"><i class="far fa-clock" aria-hidden="true"></i><small data-i18n="label_time">Tijd</small><strong dir="ltr">12:30–16:30</strong></div>
             <div class="detail-card"><i class="fas fa-location-dot" aria-hidden="true"></i><small data-i18n="label_venue">Locatie</small><strong>Buurtcentrum Xaverianen</strong><span>Xaverianenstraat 13/3, 8200 Sint-Michiels, Brugge</span></div>
-            <div class="detail-card"><i class="fas fa-users" aria-hidden="true"></i><small data-i18n="label_places">Plaatsen</small><strong data-i18n="capacity">35 plaatsen</strong></div>
+            <div class="detail-card" id="registration"><i class="fas fa-calendar-check" aria-hidden="true"></i><small data-i18n="status_label">Inschrijving</small><strong data-i18n="status_closed">Gesloten</strong></div>
         </div>
     </section>
 
-    <section class="section alt event-registration" id="registration">
-        <span class="section-kicker" data-i18n="form_kicker">Schrijf je in</span>
-        <h2 data-i18n="form_heading">Registratie</h2>
-        <p class="section-intro" data-i18n="form_intro">Vul je gegevens in om je in te schrijven. Na een succesvolle inschrijving ga je naar de veilige SumUp-betaalpagina.</p>
-        <div class="registration-layout">
-            <aside class="price-box" id="tickets" aria-labelledby="ticket-prices-heading">
-                <div class="price-card-header">
-                    <span class="price-card-icon" aria-hidden="true"><i class="fas fa-ticket"></i></span>
-                    <h3 id="ticket-prices-heading" data-i18n="tickets_title">Registratieprijzen</h3>
-                </div>
-                <p class="price-card-intro" data-i18n="tickets_intro">Schrijf je vooraf in om je plaats aan het voordelige tarief te reserveren.</p>
-                <div class="price-line" data-plan="Yes">
-                    <span data-i18n="member_price_title">Crescent Youth-leden</span>
-                    <strong class="price">€8</strong>
-                </div>
-                <div class="price-line" data-plan="No">
-                    <span data-i18n="guest_price_title">Niet-leden</span>
-                    <strong class="price">€10</strong>
-                </div>
-                <p class="note"><i class="fas fa-circle-info" aria-hidden="true"></i><span data-i18n="onsite_price">Registratie ter plaatse: €15, enkel als er nog plaatsen beschikbaar zijn.</span></p>
-                <div class="arena-capacity">
-                    <p class="note"><i class="fas fa-users" aria-hidden="true"></i><span id="capacityCount" role="status" aria-live="polite">Beschikbaarheid wordt opgehaald…</span></p>
-                    <progress id="capacityProgress" max="35" value="0" hidden aria-label="Betaalde inschrijvingen"></progress>
-                    <p id="capacityHelp" class="capacity-help"></p>
-                </div>
-                <div class="ticket-details">
-                    <p><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="side_two">Afgeschermde sportsecties voor meisjes en jongens</span></p>
-                    <p><i class="fas fa-check" aria-hidden="true"></i><span data-i18n="side_three">Betaling via SumUp na inschrijving</span></p>
-                </div>
-            </aside>
-            <div class="form-card">
-                <div class="registration-status" id="registrationAvailability" role="status" aria-live="polite">Beschikbaarheid van de inschrijving wordt gecontroleerd…</div>
-                <form id="registrationForm" class="membership-form" method="post" action="#registration" hidden>
-                    <fieldset id="registrationFields" disabled>
-                        <div class="form-row">
-                            <div class="field"><label for="firstName" data-i18n="first_name">Voornaam *</label><input id="firstName" type="text" autocomplete="given-name" maxlength="80" required></div>
-                            <div class="field"><label for="lastName" data-i18n="last_name">Achternaam *</label><input id="lastName" type="text" autocomplete="family-name" maxlength="80" required></div>
-                        </div>
-                        <div class="form-row">
-                            <div class="field"><label for="email" data-i18n="email_label">E-mailadres *</label><input id="email" type="email" autocomplete="email" maxlength="150" required></div>
-                            <div class="field"><label for="phone" data-i18n="phone_label">Telefoonnummer *</label><input id="phone" type="tel" autocomplete="tel" maxlength="30" required></div>
-                        </div>
-                        <div class="form-row">
-                            <div class="field"><label for="gender" data-i18n="gender_label">Geslacht *</label>
-                                <select id="gender" required><option value="" data-i18n="select_option">Selecteer</option><option value="Male" data-i18n="gender_male">Man</option><option value="Female" data-i18n="gender_female">Vrouw</option></select>
-                            </div>
-                        </div>
-                        <div class="field"><label for="heardFrom" data-i18n="heard_label">Hoe hoorde je over dit event?</label><input id="heardFrom" type="text" maxlength="150" data-i18n-placeholder="heard_placeholder" placeholder="Instagram, WhatsApp, vrienden, website..."></div>
-                        <div class="field bot-field" aria-hidden="true"><label for="website" data-i18n="website_label">Website</label><input type="text" id="website" tabindex="-1" autocomplete="off"></div>
-                        <div class="status-box" id="priceStatus" aria-live="polite" data-i18n="price_select">We controleren je e-mailadres of telefoonnummer om het tarief te bepalen. Je ziet het bedrag in SumUp voordat je betaalt.</div>
-                        <label class="checkbox-label" for="consent"><input id="consent" type="checkbox" value="yes" required><span><span data-i18n="consent_before">Ik geef toestemming om mijn gegevens te verwerken voor de organisatie van dit event en heb het</span> <a href="/comply_with_law/privacy-policy.html" target="_blank" rel="noopener noreferrer" data-i18n="privacy_link">privacybeleid</a> <span data-i18n="consent_after">gelezen.</span></span></label>
-                        <button type="submit" class="btn submit-btn" id="submitBtn" disabled data-i18n="submit_closed">Registratie opent binnenkort</button>
-                    </fieldset>
-                </form>
-                <noscript><p>Online registreren vereist JavaScript. Voor hulp kan je mailen naar <a href="mailto:info@crescentyouth.be">info@crescentyouth.be</a>.</p></noscript>
-                <p class="form-message" id="formMessage" role="status" aria-live="polite"></p>
-                <p class="form-help" data-i18n="payment_note">Een inschrijving is geen betalingsbewijs. Je betaling wordt apart gecontroleerd via SumUp.</p>
-            </div>
+    <section class="section alt" aria-labelledby="programme-heading">
+        <h2 id="programme-heading" data-i18n="programme">Programma</h2>
+        <p class="section-intro" data-i18n="welcome">Het onthaal begon om 12:30.</p>
+        <div class="programme-grid">
+            <article class="programme-card">
+                <bdi class="programme-time" dir="ltr">13:00–15:00</bdi>
+                <h3 data-i18n="games">Groepsspellen en teamuitdagingen</h3>
+            </article>
+            <article class="programme-card">
+                <bdi class="programme-time" dir="ltr">15:15–16:30</bdi>
+                <h3 data-i18n="sport">Sport in aparte zones voor jongens en meisjes</h3>
+            </article>
         </div>
     </section>
 

@@ -147,10 +147,10 @@ const translations = {
 
     events_highlight_title: 'Events',
     events_highlight_intro: 'Ontdek onze komende en afgelopen activiteiten per categorie. Nieuwe events verschijnen hier zodra ze aangekondigd zijn.',
-    featured_event_label: 'Afgelopen educatief event',
-    featured_event_text: 'Een workshop rond Iman, karakter en spirituele groei. Bekijk de eventpagina als voorbeeld van onze educatieve activiteiten.',
+    featured_event_label: "Afgelopen sport- en sociaal event",
+    featured_event_text: "Op 29 november 2026 kwamen jongeren samen in Buurtcentrum Xaverianen in Brugge voor groepsspellen, teamuitdagingen en sport.",
     featured_event_primary: 'Bekijk terugblik',
-    featured_event_secondary: 'Alle educatie events',
+    featured_event_secondary: "Alle afgelopen events",
 
     membership_preview_title: 'Lidmaatschap',
     membership_preview_intro: 'Voor €10 per jaar steun je onze werking en blijf je dichter bij de community, activiteiten en ledenvoordelen.',
@@ -379,10 +379,10 @@ const translations = {
 
     events_highlight_title: 'Events',
     events_highlight_intro: 'Explore our upcoming and past activities by category. New events will appear here as soon as they are announced.',
-    featured_event_label: 'Past education event',
-    featured_event_text: 'A workshop about Iman, character and spiritual growth. View the event page as an example of our educational activities.',
+    featured_event_label: "Past sports and social event",
+    featured_event_text: "On 29 November 2026, young people met at Buurtcentrum Xaverianen in Bruges for group games, team challenges and sports.",
     featured_event_primary: 'View recap',
-    featured_event_secondary: 'All education events',
+    featured_event_secondary: "All past events",
 
     membership_preview_title: 'Membership',
     membership_preview_intro: 'For €10 per year, you support our work and stay closer to the community, activities and member benefits.',
@@ -612,10 +612,10 @@ const translations = {
 
     events_highlight_title: 'Événements',
     events_highlight_intro: 'Découvre nos activités à venir et passées par catégorie. Les nouveaux événements apparaîtront ici dès leur annonce.',
-    featured_event_label: 'Événement éducatif passé',
-    featured_event_text: 'Un atelier autour de l’Iman, du caractère et de la croissance spirituelle. Consulte la page de l’événement comme exemple de nos activités éducatives.',
+    featured_event_label: "Événement sportif et social passé",
+    featured_event_text: "Le 29 novembre 2026, des jeunes se sont retrouvés au Buurtcentrum Xaverianen à Bruges pour des jeux de groupe, des défis en équipe et du sport.",
     featured_event_primary: 'Voir le récapitulatif',
-    featured_event_secondary: 'Tous les événements éducatifs',
+    featured_event_secondary: "Tous les événements passés",
 
     membership_preview_title: 'Adhésion',
     membership_preview_intro: 'Pour 10 € par an, tu soutiens notre travail et restes plus proche de la communauté, des activités et des avantages membres.',
@@ -848,10 +848,10 @@ const translations = {
 
     events_highlight_title: 'الفعاليات',
     events_highlight_intro: 'اكتشف أنشطتنا القادمة والسابقة حسب الفئة. ستظهر الفعاليات الجديدة هنا بمجرد الإعلان عنها.',
-    featured_event_label: 'فعالية تعليمية سابقة',
-    featured_event_text: 'ورشة حول الإيمان، الأخلاق، والنمو الروحي. يمكنك زيارة صفحة الفعالية كمثال على أنشطتنا التعليمية.',
+    featured_event_label: "فعالية رياضية واجتماعية سابقة",
+    featured_event_text: "في 29 نوفمبر 2026، اجتمع الشباب في مركز Xaverianen في بروج للمشاركة في ألعاب جماعية وتحديات بين الفرق وأنشطة رياضية.",
     featured_event_primary: 'عرض الملخص',
-    featured_event_secondary: 'كل الفعاليات التعليمية',
+    featured_event_secondary: "جميع الفعاليات السابقة",
 
     membership_preview_title: 'العضوية',
     membership_preview_intro: 'مقابل 10 يورو سنويًا، تدعم عملنا وتبقى أقرب إلى المجتمع والأنشطة ومزايا الأعضاء.',

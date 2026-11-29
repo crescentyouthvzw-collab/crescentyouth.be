@@ -5,7 +5,7 @@ const pages = {
       title: 'Sport', meta: 'Bekijk komende en afgelopen sportactiviteiten van Crescent Youth vzw in Brugge.',
       hero_title: 'Sport', hero_subtitle: 'Beweeg mee met sportieve activiteiten die jongeren verbinden, energie geven en teamwork versterken.',
       options_intro: 'Kies hieronder tussen komende sportactiviteiten en afgelopen sportmomenten.', upcoming_card_text: 'Bekijk komende sportactiviteiten, toernooien en actieve challenges.', past_card_text: 'Bekijk sportactiviteiten die al hebben plaatsgevonden.',
-      upcoming_intro: 'The Social Arena vindt plaats op zondag 29 november in Buurtcentrum Xaverianen. Bekijk de eventdetails en registratie-informatie.', empty_text: 'Nieuwe sportactiviteiten worden binnenkort hier geplaatst.', upcoming_item_badge: '29 november 2026', upcoming_item_text: 'Zondag 29 november 2026 · 12:30–16:30 · Buurtcentrum Xaverianen, Xaverianenstraat 13/3, 8200 Sint-Michiels, Brugge.', upcoming_item_link: 'Bekijk eventdetails',
+      empty_text: 'Nieuwe sportactiviteiten worden binnenkort hier geplaatst.',
       lightbox_label: 'Vergrote sportfoto', past_badge: 'Afgelopen sportevent', past_item_title: 'Sportmoment', past_item_text: 'Een paar sfeerbeelden van onze voetbalmomenten! Wil je erbij zijn?',
       past_item_cta: 'Volg ons op Instagram en join onze WhatsApp-groepen om mee te doen aan de volgende activiteit. Kom voetballen, ontmoet nieuwe mensen en maak deel uit van Crescent Youth.',
       cta_text: 'Nieuwe sportevents worden hier en via onze sociale kanalen gedeeld.'
@@ -14,7 +14,7 @@ const pages = {
       title: 'Sport', meta: 'View upcoming and past sports activities from Crescent Youth vzw in Bruges.',
       hero_title: 'Sport', hero_subtitle: 'Join sports activities that connect young people, build energy and strengthen teamwork.',
       options_intro: 'Choose between upcoming sports activities and past sports moments.', upcoming_card_text: 'View upcoming sports activities, tournaments and active challenges.', past_card_text: 'View sports activities that have already taken place.',
-      upcoming_intro: 'The Social Arena takes place on Sunday 29 November at Buurtcentrum Xaverianen. See the event and registration details.', empty_text: 'New sports activities will be posted here soon.', upcoming_item_badge: '29 November 2026', upcoming_item_text: 'Sunday 29 November 2026 · 12:30–16:30 · Buurtcentrum Xaverianen, Xaverianenstraat 13/3, 8200 Sint-Michiels, Brugge.', upcoming_item_link: 'View event details',
+      empty_text: 'New sports activities will be posted here soon.',
       lightbox_label: 'Enlarged sports photo', past_badge: 'Past sport event', past_item_title: 'Sports moment', past_item_text: 'A few snapshots from our football moments! Want to join us?',
       past_item_cta: 'Follow us on Instagram and join our WhatsApp groups to take part in our next activity. Come play football, meet new people and be part of Crescent Youth.',
       cta_text: 'New sports events will be shared here and through our social channels.'
@@ -23,7 +23,7 @@ const pages = {
       title: 'Sport', meta: 'Découvre les activités sportives à venir et passées de Crescent Youth vzw à Bruges.',
       hero_title: 'Sport', hero_subtitle: 'Participe à des activités sportives qui rassemblent les jeunes, donnent de l’énergie et renforcent l’esprit d’équipe.',
       options_intro: 'Choisis entre les activités sportives à venir et les moments sportifs passés.', upcoming_card_text: 'Découvre les activités sportives, tournois et défis à venir.', past_card_text: 'Découvre les activités sportives qui ont déjà eu lieu.',
-      upcoming_intro: 'The Social Arena aura lieu le dimanche 29 novembre au Buurtcentrum Xaverianen. Découvre les détails de l’événement et les informations d’inscription.', empty_text: 'Les nouvelles activités sportives seront bientôt publiées ici.', upcoming_item_badge: '29 novembre 2026', upcoming_item_text: 'Dimanche 29 novembre 2026 · 12:30–16:30 · Buurtcentrum Xaverianen, Xaverianenstraat 13/3, 8200 Sint-Michiels, Brugge.', upcoming_item_link: 'Voir les détails',
+      empty_text: 'Les nouvelles activités sportives seront bientôt publiées ici.',
       lightbox_label: 'Photo sportive agrandie', past_badge: 'Événement sportif passé', past_item_title: 'Moment sportif', past_item_text: 'Quelques photos de nos moments de football ! Envie de nous rejoindre ?',
       past_item_cta: 'Suivez-nous sur Instagram et rejoignez nos groupes WhatsApp pour participer à nos prochaines activités. Venez jouer au football, rencontrer de nouvelles personnes et faire partie de Crescent Youth.',
       cta_text: 'Les nouveaux événements sportifs seront partagés ici et via nos réseaux sociaux.'
@@ -32,7 +32,7 @@ const pages = {
       title: 'الرياضة', meta: 'اطلع على الأنشطة الرياضية القادمة والسابقة لشبيبة الهلال في بروج.',
       hero_title: 'الرياضة', hero_subtitle: 'شارك في أنشطة رياضية تجمع الشباب، وتمنحهم الطاقة، وتعزز روح الفريق.',
       options_intro: 'اختر بين الأنشطة الرياضية القادمة واللحظات الرياضية السابقة.', upcoming_card_text: 'اطلع على الأنشطة الرياضية والبطولات والتحديات القادمة.', past_card_text: 'اطلع على الأنشطة الرياضية التي أُقيمت سابقًا.',
-      upcoming_intro: 'تُقام فعالية The Social Arena يوم الأحد 29 نوفمبر في Buurtcentrum Xaverianen. اطّلع على تفاصيل الفعالية ومعلومات التسجيل.', empty_text: 'سيتم نشر الأنشطة الرياضية الجديدة هنا قريبًا.', upcoming_item_badge: '29 نوفمبر 2026', upcoming_item_text: 'الأحد 29 نوفمبر 2026 · ⁦12:30–16:30⁩ · Buurtcentrum Xaverianen, Xaverianenstraat 13/3, 8200 Sint-Michiels, Brugge.', upcoming_item_link: 'تفاصيل الفعالية',
+      empty_text: 'سيتم نشر الأنشطة الرياضية الجديدة هنا قريبًا.',
       lightbox_label: 'صورة رياضية مكبرة', past_badge: 'فعالية رياضية سابقة', past_item_title: 'لحظة رياضية', past_item_text: 'بعض الصور من لحظاتنا في كرة القدم! هل ترغب في الانضمام إلينا؟',
       past_item_cta: 'تابعونا على إنستغرام وانضموا إلى مجموعاتنا على واتساب للمشاركة في أنشطتنا القادمة. تعالوا للعب كرة القدم، والتعرّف على أشخاص جدد، وكونوا جزءًا من شباب الهلال.',
       cta_text: 'سيتم نشر الفعاليات الرياضية الجديدة هنا وعبر قنواتنا الاجتماعية.'
@@ -44,7 +44,7 @@ const pages = {
       title: 'Sociale activiteiten', meta: 'Bekijk komende en afgelopen sociale activiteiten van Crescent Youth vzw in Brugge.',
       hero_title: 'Sociale activiteiten', hero_subtitle: 'Ontmoet, verbind en geniet van warme communitymomenten waar jongeren elkaar beter leren kennen.',
       options_intro: 'Kies hieronder tussen komende sociale activiteiten en afgelopen communitymomenten.', upcoming_card_text: 'Bekijk komende ontmoetingen, creatieve activiteiten en gezellige communitymomenten.', past_card_text: 'Bekijk sociale activiteiten die al hebben plaatsgevonden.',
-      upcoming_intro: 'The Social Arena is een samenwerking tussen Sociale Activiteiten en Sport. Bekijk de eventdetails en registratie-informatie.', empty_text: 'Nieuwe sociale activiteiten worden binnenkort hier geplaatst.',
+      empty_text: 'Nieuwe sociale activiteiten worden binnenkort hier geplaatst.',
       event_kicker: 'Terugblik', past_intro: 'Een terugblik op onze Zusters Iftar van 8 maart in Brugge.',
       past_badge: 'Afgelopen sociaal event', past_item_title: 'Zusters Iftar', past_item_text: 'Op 8 maart kwamen zusters samen in Brugge voor een warme avond van bezinning, creativiteit, gebed en een gezamenlijke iftar.',
       event_date_label: 'Datum', event_date: '8 maart', event_location_label: 'Locatie', event_location: 'Brugge', event_program_label: 'Programma', event_program: 'Lezing, tasbeeh-activiteit, gezamenlijk gebed en iftar',
@@ -55,7 +55,7 @@ const pages = {
       title: 'Social activities', meta: 'View upcoming and past social activities from Crescent Youth vzw in Bruges.',
       hero_title: 'Social activities', hero_subtitle: 'Meet, connect and enjoy warm community moments where young people get to know each other better.',
       options_intro: 'Choose between upcoming social activities and past community moments.', upcoming_card_text: 'View upcoming meetups, creative activities and warm community moments.', past_card_text: 'View social activities that have already taken place.',
-      upcoming_intro: 'The Social Arena is a collaboration between Social Activities and Sport. View the event and registration details.', empty_text: 'New social activities will be posted here soon.',
+      empty_text: 'New social activities will be posted here soon.',
       event_kicker: 'Event recap', past_intro: 'A look back at our Sisters’ Iftar on 8 March in Bruges.',
       past_badge: 'Past social event', past_item_title: 'Sisters’ Iftar', past_item_text: 'On 8 March, sisters came together in Bruges for a warm evening of reflection, creativity, prayer and a shared iftar.',
       event_date_label: 'Date', event_date: '8 March', event_location_label: 'Location', event_location: 'Bruges', event_program_label: 'Programme', event_program: 'Talk, tasbeeh activity, communal prayer and iftar',
@@ -66,7 +66,7 @@ const pages = {
       title: 'Activités sociales', meta: 'Découvre les activités sociales à venir et passées de Crescent Youth vzw à Bruges.',
       hero_title: 'Activités sociales', hero_subtitle: 'Rencontre, crée du lien et profite de moments chaleureux où les jeunes apprennent à mieux se connaître.',
       options_intro: 'Choisis entre les activités sociales à venir et les moments communautaires passés.', upcoming_card_text: 'Découvre les rencontres, activités créatives et moments communautaires à venir.', past_card_text: 'Découvre les activités sociales qui ont déjà eu lieu.',
-      upcoming_intro: 'The Social Arena est une collaboration entre les activités sociales et sportives. Consulte les détails de l’événement et de l’inscription.', empty_text: 'Les nouvelles activités sociales seront bientôt publiées ici.',
+      empty_text: 'Les nouvelles activités sociales seront bientôt publiées ici.',
       event_kicker: 'Retour en images', past_intro: 'Retour sur notre Iftar des sœurs du 8 mars à Bruges.',
       past_badge: 'Événement social passé', past_item_title: 'Iftar des sœurs', past_item_text: 'Le 8 mars, des sœurs se sont réunies à Bruges pour une soirée chaleureuse de réflexion, de créativité, de prière et d’iftar partagé.',
       event_date_label: 'Date', event_date: '8 mars', event_location_label: 'Lieu', event_location: 'Bruges', event_program_label: 'Programme', event_program: 'Conférence, activité tasbeeh, prière commune et iftar',
@@ -77,7 +77,7 @@ const pages = {
       title: 'الأنشطة الاجتماعية', meta: 'اطلع على الأنشطة الاجتماعية القادمة والسابقة لشبيبة الهلال في بروج.',
       hero_title: 'الأنشطة الاجتماعية', hero_subtitle: 'تعرّف، تواصل، واستمتع بلحظات مجتمعية دافئة يتعرف فيها الشباب على بعضهم أكثر.',
       options_intro: 'اختر بين الأنشطة الاجتماعية القادمة واللحظات المجتمعية السابقة.', upcoming_card_text: 'اطلع على اللقاءات والأنشطة الإبداعية واللحظات المجتمعية القادمة.', past_card_text: 'اطلع على الأنشطة الاجتماعية التي أُقيمت سابقًا.',
-      upcoming_intro: 'تُقام فعالية The Social Arena بالتعاون بين الأنشطة الاجتماعية والرياضة. اطّلع على تفاصيل الفعالية والتسجيل.', empty_text: 'سيتم نشر الأنشطة الاجتماعية الجديدة هنا قريبًا.',
+      empty_text: 'سيتم نشر الأنشطة الاجتماعية الجديدة هنا قريبًا.',
       event_kicker: 'لمحة من الفعالية', past_intro: 'نظرة على إفطار الأخوات الذي أُقيم يوم 8 مارس في بروج.',
       past_badge: 'فعالية اجتماعية سابقة', past_item_title: 'إفطار الأخوات', past_item_text: 'في 8 مارس، اجتمعت الأخوات في بروج لقضاء أمسية دافئة جمعت بين التأمل والإبداع والصلاة والإفطار الجماعي.',
       event_date_label: 'التاريخ', event_date: '8 مارس', event_location_label: 'المكان', event_location: 'بروج', event_program_label: 'البرنامج', event_program: 'محاضرة، نشاط لصنع المسبحة، صلاة جماعية وإفطار',
@@ -140,21 +140,25 @@ const pages = {
 
 const common = {
   nl: {
+    arena_badge: "29 november 2026", arena_text: "Op 29 november 2026 kwamen jongeren samen in Buurtcentrum Xaverianen in Brugge voor groepsspellen, teamuitdagingen en sport.", arena_link: "Bekijk de terugblik",
     nav_home: 'Home', nav_activities: 'Activiteiten', nav_events: 'Events', nav_membership: 'Lidmaatschap', nav_donate: 'Doneren', nav_faq: 'FAQ', nav_register: 'Lid worden', nav_contact: 'Contact',
     hero_events: 'Bekijk events', hero_back: 'Terug naar activiteiten', events_title: 'Events', upcoming_title: 'Komende events', past_title: 'Afgelopen events', upcoming_card_title: 'Komende events', past_card_title: 'Afgelopen events', image_later: 'Afbeelding later toevoegen', cta_title: 'Blijf op de hoogte', cta_button: 'Contacteer ons',
     footer_about: 'Wij verbinden jongeren van alle achtergronden met islamitische waarden via educatie, sport en inspirerende activiteiten.', footer_links_title: 'Snelle links', footer_home: 'Home', footer_activities: 'Wat doen wij?', footer_membership: 'Lidmaatschap', footer_contact: 'Contact', footer_contact_title: 'Contact info', footer_terms: 'Algemene voorwaarden', footer_privacy: 'Privacybeleid', footer_cookie: 'Cookiebeleid', footer_top: 'Terug naar boven', footer_rights: 'Alle rechten voorbehouden', cookies_text: 'We gebruiken cookies om jouw ervaring te verbeteren. Door onze site te blijven gebruiken, accepteer je ons', cookies_policy: 'cookiebeleid', cookies_button: 'Akkoord', slideshow_previous: 'Vorige foto', slideshow_next: 'Volgende foto', slideshow_pause: 'Pauzeer slideshow', slideshow_play: 'Start slideshow'
   },
   en: {
+    arena_badge: "29 November 2026", arena_text: "On 29 November 2026, young people met at Buurtcentrum Xaverianen in Bruges for group games, team challenges and sports.", arena_link: "View event recap",
     nav_home: 'Home', nav_activities: 'Activities', nav_events: 'Events', nav_membership: 'Membership', nav_donate: 'Donate', nav_faq: 'FAQ', nav_register: 'Join us', nav_contact: 'Contact',
     hero_events: 'View events', hero_back: 'Back to activities', events_title: 'Events', upcoming_title: 'Upcoming events', past_title: 'Past events', upcoming_card_title: 'Upcoming events', past_card_title: 'Past events', image_later: 'Image coming later', cta_title: 'Stay updated', cta_button: 'Contact us',
     footer_about: 'We connect young people from all backgrounds through Islamic values, education, sport and inspiring activities.', footer_links_title: 'Quick links', footer_home: 'Home', footer_activities: 'What we do', footer_membership: 'Membership', footer_contact: 'Contact', footer_contact_title: 'Contact info', footer_terms: 'Terms and conditions', footer_privacy: 'Privacy policy', footer_cookie: 'Cookie policy', footer_top: 'Back to top', footer_rights: 'All rights reserved', cookies_text: 'We use cookies to improve your experience. By continuing to use our site, you accept our', cookies_policy: 'cookie policy', cookies_button: 'Accept', slideshow_previous: 'Previous photo', slideshow_next: 'Next photo', slideshow_pause: 'Pause slideshow', slideshow_play: 'Play slideshow'
   },
   fr: {
+    arena_badge: "29 novembre 2026", arena_text: "Le 29 novembre 2026, des jeunes se sont retrouvés au Buurtcentrum Xaverianen à Bruges pour des jeux de groupe, des défis en équipe et du sport.", arena_link: "Voir le récapitulatif",
     nav_home: 'Accueil', nav_activities: 'Activités', nav_events: 'Événements', nav_membership: 'Adhésion', nav_donate: 'Faire un don', nav_faq: 'FAQ', nav_register: 'Devenir membre', nav_contact: 'Contact',
     hero_events: 'Voir les événements', hero_back: 'Retour aux activités', events_title: 'Événements', upcoming_title: 'Événements à venir', past_title: 'Événements passés', upcoming_card_title: 'Événements à venir', past_card_title: 'Événements passés', image_later: 'Image à ajouter plus tard', cta_title: 'Reste informé', cta_button: 'Contacte-nous',
     footer_about: 'Nous rassemblons des jeunes de tous horizons autour de valeurs islamiques, de l’éducation, du sport et d’activités inspirantes.', footer_links_title: 'Liens rapides', footer_home: 'Accueil', footer_activities: 'Ce que nous faisons', footer_membership: 'Adhésion', footer_contact: 'Contact', footer_contact_title: 'Contact', footer_terms: 'Conditions générales', footer_privacy: 'Politique de confidentialité', footer_cookie: 'Politique relative aux cookies', footer_top: 'Retour en haut', footer_rights: 'Tous droits réservés', cookies_text: 'Nous utilisons des cookies pour améliorer ton expérience. En continuant à utiliser notre site, tu acceptes notre', cookies_policy: 'politique relative aux cookies', cookies_button: 'Accepter', slideshow_previous: 'Photo précédente', slideshow_next: 'Photo suivante', slideshow_pause: 'Mettre le diaporama en pause', slideshow_play: 'Lancer le diaporama'
   },
   ar: {
+    arena_badge: "29 نوفمبر 2026", arena_text: "في 29 نوفمبر 2026، اجتمع الشباب في مركز Xaverianen في بروج للمشاركة في ألعاب جماعية وتحديات بين الفرق وأنشطة رياضية.", arena_link: "عرض ملخص الفعالية",
     nav_home: 'الرئيسية', nav_activities: 'الأنشطة', nav_events: 'الفعاليات', nav_membership: 'العضوية', nav_donate: 'تبرع', nav_faq: 'الأسئلة الشائعة', nav_register: 'انضم إلينا', nav_contact: 'اتصل بنا',
     hero_events: 'عرض الفعاليات', hero_back: 'العودة إلى الأنشطة', events_title: 'الفعاليات', upcoming_title: 'الفعاليات القادمة', past_title: 'الفعاليات السابقة', upcoming_card_title: 'الفعاليات القادمة', past_card_title: 'الفعاليات السابقة', image_later: 'سيتم إضافة الصورة لاحقًا', cta_title: 'ابقَ على اطلاع', cta_button: 'تواصل معنا',
     footer_about: 'نربط الشباب من مختلف الخلفيات بالقيم الإسلامية من خلال التعليم والرياضة والأنشطة الملهمة.', footer_links_title: 'روابط سريعة', footer_home: 'الرئيسية', footer_activities: 'ماذا نفعل؟', footer_membership: 'العضوية', footer_contact: 'اتصل بنا', footer_contact_title: 'معلومات التواصل', footer_terms: 'الشروط والأحكام', footer_privacy: 'سياسة الخصوصية', footer_cookie: 'سياسة ملفات تعريف الارتباط', footer_top: 'العودة إلى الأعلى', footer_rights: 'جميع الحقوق محفوظة', cookies_text: 'نستخدم ملفات تعريف الارتباط لتحسين تجربتك. باستخدامك للموقع فإنك توافق على', cookies_policy: 'سياسة ملفات تعريف الارتباط', cookies_button: 'موافق', slideshow_previous: 'الصورة السابقة', slideshow_next: 'الصورة التالية', slideshow_pause: 'إيقاف عرض الشرائح مؤقتًا', slideshow_play: 'تشغيل عرض الشرائح'
@@ -300,10 +304,6 @@ const galleryDescriptions = Array.from(document.images)
 let currentLanguage = localStorage.getItem('siteLang') || 'nl';
 
 function dictionaryFor(lang) {
-  if (pageName === 'social') {
-    const { upcoming_item_badge, upcoming_item_text, upcoming_item_link } = pages.sport[lang];
-    return { ...common[lang], ...pageData[lang], upcoming_item_badge, upcoming_item_text, upcoming_item_link };
-  }
   return { ...common[lang], ...pageData[lang] };
 }
 
